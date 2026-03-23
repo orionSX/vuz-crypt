@@ -1,0 +1,12 @@
+{
+    "qwerasdf": {
+        "algorithm": "AES",
+        "key": "D89i9z82PDE1LZUMDYs4i5w751z8cJ5HRUV5KeV97LA=",
+        "date": "2026-03-23 07:51:56"
+    },
+    "gfd": {
+        "algorithm": "TripleDES",
+        "key": "fMyoCI/TqUqphPWJrEiBu7rqcTt25wJ6",
+        "date": "2026-03-23 08:02:38"
+    }
+}
